@@ -1,15 +1,127 @@
 <!DOCTYPE html>
 
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marin County Covid-19 Key Indicators</title>
+    <title>Marin County CA</title>
     <meta name="description" content="COVID-19 key indicators, current statistics, and historical KPIs for Marin County, California.">
+
+	<style>
+  :root {
+    --text: #1f2937;
+    --muted: #4b5563;
+    --bg: #f9fafb;
+    --card: #ffffff;
+    --border: #e5e7eb;
+    --accent: #1d4ed8;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--bg);
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem;
+  }
+
+  h1, h2, h3, h4, h5 {
+    color: #111827;
+    line-height: 1.3;
+    margin-top: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h1 {
+    font-size: 1.85rem;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+  }
+
+  h2, h4 {
+    font-size: 1.35rem;
+  }
+
+  h3, h5 {
+    font-size: 1.1rem;
+    color: var(--muted);
+  }
+
+  p {
+    margin: 0 0 1rem;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1.25rem auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.5rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.25rem 0;
+    background: var(--card);
+    font-size: 0.95rem;
+    border: 1px solid var(--border);
+  }
+
+  th, td {
+    padding: 0.65rem 0.85rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+
+  th {
+    background-color: #f3f4f6;
+    font-weight: 600;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+  }
+
+  .wp-block-file {
+    margin: 1rem 0;
+  }
+
+  .wp-block-file a {
+    display: inline-block;
+    margin-right: 0.75rem;
+    margin-bottom: 0.5rem;
+  }
+
+	figure ul {
+  	list-style: none;
+  	padding: 0;
+}
+</style>
+	
 </head>
 
 <body>
+
+	<h1>Marin County Covid-19 Key Indicators</h1>
 
 <p>Marin County, adjacent to Sonoma County, has data available, and for comparison its results are given here. </p>
 	
@@ -20,43 +132,44 @@
 <figure>
 <ul>
 	<li><figure>
-		<img data-recalc-dims="1" decoding="async" width="580" height="417" src="Marin_plotActual-2021-03-10.jpeg">
+		<img data-recalc-dims="1" decoding="async" width="580" height="417" src="Marin_plotActual-2021-03-10.jpeg" alt="Marin County actual COVID-19 cases plot">
 	</figure>
 	</li>
 	<li><figure>
-		<img data-recalc-dims="1" decoding="async" width="580" height="417" src="Marin_plotEstR-2021-03-10.jpeg">
+		<img data-recalc-dims="1" decoding="async" width="580" height="417" src="Marin_plotEstR-2021-03-10.jpeg"alt="Marin County estimated COVID-19 cases plot">
 	</figure>
 	</li>
 </ul>
 </figure>
 
 <h4 class="wp-block-heading">Current statistics</h4>
-	
-<table>
- <thead>
-  <tr>
-   <th style="text-align:left;"> County </th>
-   <th style="text-align:right;"> doubling.rate </th>
-   <th style="text-align:right;"> start.day </th>
-   <th style="text-align:right;"> end.day </th>
-   <th style="text-align:left;"> Date </th>
-   <th style="text-align:right;"> mean R </th>
-   <th style="text-align:right;"> Infections per day </th>
-  </tr>
- </thead>
-<tbody>
-  <tr>
-   <td style="text-align:left;"> Marin </td>
-   <td style="text-align:right;"> 50.95 </td>
-   <td style="text-align:right;"> 14 </td>
-   <td style="text-align:right;"> 371 </td>
-   <td style="text-align:left;"> 2021-03-09 </td>
-   <td style="text-align:right;"> 0.66 </td>
-   <td style="text-align:right;"> 32.56 </td>
-  </tr>
-</tbody>
-</table>
 
+<div style="overflow-x: auto;">
+	<table>
+	 <thead>
+	  <tr>
+	   <th style="text-align:left;"> County </th>
+	   <th style="text-align:right;"> doubling.rate </th>
+	   <th style="text-align:right;"> start.day </th>
+	   <th style="text-align:right;"> end.day </th>
+	   <th style="text-align:left;"> Date </th>
+	   <th style="text-align:right;"> mean R </th>
+	   <th style="text-align:right;"> Infections per day </th>
+	  </tr>
+	 </thead>
+	<tbody>
+	  <tr>
+	   <td style="text-align:left;"> Marin </td>
+	   <td style="text-align:right;"> 50.95 </td>
+	   <td style="text-align:right;"> 14 </td>
+	   <td style="text-align:right;"> 371 </td>
+	   <td style="text-align:left;"> 2021-03-09 </td>
+	   <td style="text-align:right;"> 0.66 </td>
+	   <td style="text-align:right;"> 32.56 </td>
+	  </tr>
+	</tbody>
+	</table>
+</div>
 <h4 class="wp-block-heading">Current Comment and KPIs</h4>
 
 <p>Data may be newer than comment below, as I do not comment every day. </p>
@@ -67,7 +180,7 @@
 
 <div class="wp-block-file">
 	<a href="Marin-KPI-History-2021-03-10.html" target="_blank" rel="noreferrer noopener">Marin KPI History 2021-03-10</a>
-	<p></p>
+	<br>
 	<a href="Marin-KPI-History-2021-03-10.html" class="wp-block-file__button" download>Download</a>
 </div>
 
@@ -345,7 +458,7 @@
 
 
 
-<p>9/11/20 – Mean reproduction rate is 0.63, staying down, possibly due to bad air from smoke. Over 25.3 infections per day, and the doubling rate is at 262 days. Recoveries are 92% of infections.  </p>
+<p>9/11/20 – Mean reproduction rate is 0.63, staying down, possibly due to bad air from smoke. Over 25.3 infections per day, and the doubling rate is at 26.2 days. Recoveries are 92% of infections.  </p>
 
 
 
@@ -365,7 +478,7 @@
 
 
 
-<p>8/27/20 – Mean reproduction rate is 1.07. BAcksliding has occurred, but not far from 1. There are now about 23.4 infections per day, and the doubling rate is 24.9 days. Recoveries are 92% of infections.  </p>
+<p>8/27/20 – Mean reproduction rate is 1.07. Backsliding has occurred, but not far from 1. There are now about 23.4 infections per day, and the doubling rate is 24.9 days. Recoveries are 92% of infections.  </p>
 
 
 
@@ -373,11 +486,11 @@
 
 
 
-<p>8/25/20 – Mean reproduction rate is 0.75, a good result below 1. The smokefor fires is keeping residents home and reducing travel and mixing. There are now about 23 infections per day, and the doubling rate is almost 24.76 days. Recoveries are 91% of infections.  </p>
+<p>8/25/20 – Mean reproduction rate is 0.75, a good result below 1. The smoke from fires is keeping residents home and reducing travel and mixing. There are now about 23 infections per day, and the doubling rate is almost 24.76 days. Recoveries are 91% of infections.  </p>
 
 
 
-<p>8/21/20 – Mean reproduction rate is 0.45, a new low not seen since April. Thre continue to be about 42 infections per day, and the doubling rate is almost 26 days. Recoveries are 91% of infections.  </p>
+<p>8/21/20 – Mean reproduction rate is 0.45, a new low not seen since April. There continues to be about 42 infections per day, and the doubling rate is almost 26 days. Recoveries are 91% of infections.  </p>
 
 
 
@@ -413,7 +526,7 @@
 
 
 
-<p>8/06/2020 – Marin reproduction rate is 0..82, and Recoveries are 86% of infections. There are about 40 new infections per day, and it takes 23.36 days for infections to double.  Close to a week in Marin with reproduction rate below 1.</p>
+<p>8/06/2020 – Marin reproduction rate is 0.82, and Recoveries are 86% of infections. There are about 40 new infections per day, and it takes 23.36 days for infections to double.  Close to a week in Marin with reproduction rate below 1.</p>
 
 
 
@@ -481,7 +594,7 @@
 
 
 
-<p>7/15/2020 – Marin reproduction rate is 1.11. There are about 22 new cases per day, continuing the increase. It is notpretty, though the R value still below the average.  Recoveries are 71% of infections.  22.7 days for infections to double.  Not pretty for Marin County. Stronger social distancing is required.</p>
+<p>7/15/2020 – Marin reproduction rate is 1.11. There are about 22 new cases per day, continuing the increase. It is not pretty, though the R value is still below the average.  Recoveries are 71% of infections.  22.7 days for infections to double.  Not pretty for Marin County. Stronger social distancing is required.</p>
 
 
 
