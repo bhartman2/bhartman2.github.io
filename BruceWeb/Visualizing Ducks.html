@@ -3,62 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Visualizing Ducks – Bruce Hartman</title>
+  <title>Visualizing Ducks</title>
 </head>
 <body>
   <header>
-    <p>Category: <a href="https://drbrucehartman.net/brucewebsite/category/outdoors/">Outdoors</a></p>
     <h1>Visualizing Ducks</h1>
-    <p>By <a href="https://drbrucehartman.net/brucewebsite/author/bruce/">bruce</a> · July 12, 2020</p>
   </header>
 
-  <main>
-    <article>
       <p>
         We have a lot of ducks, mostly mallards, on the trail near here. I’ve been snapping pics of them as we walk the trail. I’m wondering where the ducks tend to be. Are they evenly distributed, using the entire stream, or do they favor particular places?
       </p>
-
+  <br/>
       <figure>
-        <img src="ducks-map.jpg" alt="Map showing duck sightings along the trail" />
+        <img src="https://bhartman2.github.io/BruceWeb/Ducks-Map-2020-03-21-091358-768x817.png" alt="Map showing duck sightings along the trail" />
         <figcaption>Map of duck sightings along the trail</figcaption>
       </figure>
-
-      <p>
-        I captured the data about the duck pictures from my <a href="https://photos.google.com/album/AF1QipPyN9W1hkexrjuMa6yke5NgRai2e-Rzpf7XmFYl">Google Photos album</a> of the duck pictures. While the album displays the pictures nicely, it does not easily get you the latitude, longitude, and date-time for the photos in a batch. You can download the extended data using a Google utility called <a href="https://takeout.google.com/settings/takeout/">Google takeout</a>. Warning– it will download all the data you’ve stored in Google unless you select just what you want. I chose the Ducks album only. It is a batch process, and eventually you will get by email links to some zip files containing your data.
+  <br/>
+  
+  <p>
+        I captured the data about the duck pictures from my <a href="https://photos.google.com/album/AF1QipPyN9W1hkexrjuMa6yke5NgRai2e-Rzpf7XmFYl">Google Photos album</a> of the duck pictures. While the album displays the pictures nicely, it does not easily get you the latitude, longitude, and date-time for the photos in a batch. 
       </p>
-
+      <br/>
+      <p>You can download the extended data using a Google utility called <a href="https://takeout.google.com/settings/takeout/">Google takeout</a>. Warning– it will download all the data you’ve stored in Google unless you select just what you want. I chose the Ducks album only. It is a batch process, and eventually you will get by email links to some zip files containing your data.
+      </p>
+  <br/>
       <p>
         Part of the data you get is a set of JSON files for each photo, containing the metadata for each picture. I then had to write a program to extract the appropriate JSON data in each file and write it all into a GPX file. A GPX file is coded in XML, so you just need to get the necessary information inside the proper tags. I chose php to write the program.
       </p>
-
+<br/>
       <p>
-        Once you have the GPX file, you can upload it into any mapping environment that will let you do so. I downloaded my GPX file to my desktop. I chose Google’s <a href="https://www.google.com/maps/d/u/0/">MyMaps</a> to visualize the data. The result is a <a href="https://www.google.com/maps/d/drive?state=%7B%22ids%22%3A%5B%221V8akfs6BQvXyQvGC20ZiYq6iiJxb5yo6%22%5D%2C%22action%22%3A%22open%22%2C%22userId%22%3A%22107777829305010016037%22%7D&amp;usp=sharing">Google satellite map with the duck sightings placed on it</a>.
+        Once you have the GPX file, you can upload it into any mapping environment that will let you do so. I downloaded my GPX file to my desktop. I chose Google’s <a href="https://www.google.com/maps/d/u/0/">MyMaps</a> to visualize the data. The result is a <a href="https:/bhartman2.github.io/BruceWeb/Ducks-Map-2020-03-21-091358-768x817.png">Google satellite map with the duck sightings placed on it</a>.
       </p>
-
+<br/>
       <p>
         As I take more pictures, I will repeat this process periodically till I have mapped the duck sightings I observed for a year. I should have a nice map of the ducks. Then I will work on the second year.
       </p>
-    </article>
-
-    <footer>
-      <p>
-        Tags:
-        <a href="https://drbrucehartman.net/brucewebsite/tag/analytics/">analytics</a>,
-        <a href="https://drbrucehartman.net/brucewebsite/tag/ducks/">ducks</a>,
-        <a href="https://drbrucehartman.net/brucewebsite/tag/nature/">nature</a>
-      </p>
-      <nav aria-label="Post navigation">
-        <a href="https://drbrucehartman.net/brucewebsite/maritime-innovation-centers/">&larr; Maritime Innovation Centers</a> |
-        <a href="https://drbrucehartman.net/brucewebsite/sonoma-coronavirus-data/">Sonoma County &rarr;</a>
-      </nav>
-    </footer>
-  </main>
-
-  <footer>
-    <p><strong>Bruce Hartman</strong> — Supply Chain and Big Data start here</p>
-    <p>Email: <a href="mailto:bruce@drbrucehartman.net">bruce@drbrucehartman.net</a> · Location: Tucson, AZ</p>
-    <p>&copy; 2025 Bruce Hartman</p>
-  </footer>
 </body>
 </html>
 
