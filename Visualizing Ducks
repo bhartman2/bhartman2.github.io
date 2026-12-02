@@ -20,6 +20,7 @@
         <section>
             <h2>Overview &amp; Project Intent</h2>
             <p>We have a lot of ducks, mostly mallards, on the trail near here. I’ve been snapping pics of them as we walk the trail. I’m wondering where the ducks tend to be. Are they evenly distributed, using the entire stream, or do they favor particular places?</p>
+
             <p>My goal is to map duck sightings along the trail over the course of a year, followed by a second year of data collection.</p>
         </section>
 
@@ -43,7 +44,7 @@
                     Uploaded the generated GPX file into <a href="https://www.google.com/maps/d/u/0/">Google MyMaps</a>.
                 </li>
                 <li>
-                Plot the sightings on a <a href="https://github.com/bhartman2/BruceWeb/Ducks-Map-2020-03-21-091358-768x817.png">Google satellite map</a>.
+                Plotted the sightings on a <a href="https://github.com/bhartman2/BruceWeb/Ducks-Map-2020-03-21-091358-768x817.png">Google satellite map</a>.
                 </li>
             </ol>
         </section>
