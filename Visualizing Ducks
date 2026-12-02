@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Visualizing Ducks – Bruce Hartman</title>
+    <title>Visualizing Ducks</title>
 </head>
 <body>
 
@@ -40,7 +40,10 @@
                 </li>
                 <li>
                     <strong>Mapping &amp; Visualization:</strong> 
-                    Uploaded the generated GPX file into <a href="https://www.google.com/maps/d/u/0/">Google MyMaps</a> to plot the sightings on a <a href="https://www.google.com/maps/d/drive?state=%7B%22ids%22%3A%5B%221V8akfs6BQvXyQvGC20ZiYq6iiJxb5yo6%22%5D%2C%22action%22%3A%22open%22%2C%22userId%22%3A%22107777829305010016037%22%7D&amp;usp=sharing">Google satellite map</a>.
+                    Uploaded the generated GPX file into <a href="https://www.google.com/maps/d/u/0/">Google MyMaps</a>.
+                </li>
+                <li>
+                Plot the sightings on a <a href="https://github.com/bhartman2/BruceWeb/Ducks-Map-2020-03-21-091358-768x817.png">Google satellite map</a>.
                 </li>
             </ol>
         </section>
