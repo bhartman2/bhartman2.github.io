@@ -2,11 +2,8 @@
 title: "Linear Models"
 author:
   name: David Diez, UCLA; Bruce Hartman, University of St. Francis
-date: "2026-08-03"
+date: 2026-08-03 Revised `r lubridate::format_ISO8601(lubridate::now())`
 output:
-  html_document:
-    toc: true
-    df_print: paged
   html_notebook:
     toc: true
     toc_float: true
@@ -31,7 +28,7 @@ This will only cover linear models for the purposes of Stat M12.
 We need the following packages for our analysis. Make sure the packages
 are accessible to our notebook.
 
-```{r message=FALSE}
+```{r message=FALSE, warning=FALSE, include=FALSE}
 # install mbadtools from github
 if(!("mbadtools" %in% installed.packages())) pak::pak("bhartman2/mbadtools")
 library(mbadtools) # load mbadtools
@@ -184,5 +181,8 @@ confint(fit, level=0.9)
 The nice writeup by Diez about basic regression covers what you need to know. BH added some more modern ways of getting the results with R. There's even a discussion of residual diagnosis, a very important part of modeling with a linear model.
 
 # References
-:::{#r1}
-1. Diez, David (n.d.) Linear Models. [https://www.ddiez.com/teac/r/linear_models.php](https://www.ddiez.com/teac/r/linear_models.php)
+:::{#reference-block}
+
+[]{#r1}1. Diez, David (n.d.) Linear Models. [https://www.ddiez.com/teac/r/linear_models.php](https://www.ddiez.com/teac/r/linear_models.php)
+
+:::
