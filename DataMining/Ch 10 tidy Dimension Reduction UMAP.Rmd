@@ -3,7 +3,8 @@ title: Ch 10 tidy Dimension Reduction UMAP
 author: 
   name: Bruce Hartman
   affiliation: University of St. Francis
-date: 2026-09-26 Revised `r lubridate::now() %>% format_ISO8601()`
+date: 2026-09-26 Revised `r Sys.time()
+`
 output: 
   html_notebook: 
     toc: true
@@ -131,13 +132,15 @@ Both preprocessing recipes successfully compressed the original numeric predicto
 The results demonstrate that the PCA-based model outperformed the UMAP-based model, achieving a lower Root Mean Square Error (RMSE) of 5.470 compared to UMAP's RMSE of 7.916. This indicates that, for this specific dataset and linear modeling approach, the orthogonal linear transformations used by PCA were more effective at capturing the most relevant variance for predicting median home values than the non-linear, local manifold structure extracted by UMAP.
 
 # References
-:::{#r1}
+:::{reference-block}
+
+[]{#r1}
 McInnes, L., Healy, J. and Melville, J. (2020) UMAP:Uniform Manifold Approximation and Projection for Dimension Reduction. (https://arxiv.org/pdf/1802.03426)
 
-:::{r2}
+[]{r2}
 Hvitfeldt E, Kuhn M (2026). embed: Extra Recipes for Encoding Predictors. R package version 1.2.2, (https://embed.tidymodels.org). 
 
-:::{#r3}
+[]{#r3}
 McInnes, L. (2018). How UMAP works. umap 0.5.8 documentation.  (https://umap-learn.readthedocs.io/en/latest/how_umap_works.html)
 
 :::
