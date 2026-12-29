@@ -3,7 +3,7 @@ title: Ch02 2-3-2 Modern Contour Plots
 author: 
   name: Bruce Hartman
   affiliation: University of St. Francis
-date: 2026-10-14 Revised `r lubridate::now() %>% format_ISO8601()`
+date: 2026-10-14 Revised `r format(Sys.time(), "%Y-%m-%d %H:%M:%S")`
 output: 
   html_notebook: 
     toc: true
@@ -129,7 +129,9 @@ plot_ly(x = ~x, y = ~y, z = ~as.matrix(fa)) %>% add_surface()
 We found out how to draw contour plots, heat maps, and surfaces the modern tidyverse way.
 
 # References
-::: {#r1}
+::: {reference-block}
+[]{#r1}
 1. ISLR (2013), Chapter 2 Statistical Learning, page 46-47.
 
+:::
 
