@@ -3,7 +3,7 @@ title: Ch02 2-3-4 Loading Data
 author: 
   name: Bruce Hartman
   affiliation: University of St. Francis
-date: 2026-10-14 Revised `r lubridate::now() %>% format_ISO8601()`
+date: 2026-10-14 Revised `r format(Sys.time(), "%Y-%m-%d %H:%M:%S")`
 output: 
   html_notebook: 
     toc: true
@@ -104,7 +104,8 @@ Auto %>% skim %>% select(skim_variable, numeric.p50) %>%
 We found out how do things in sections 2.3.4 and 2.3.5 the modern tidyverse way.
 
 # References
-::: {#r1}
+::: {#reference-block}
+[]{#r1}
 1. ISLR (2013), Chapter 2 Statistical Learning, page 48-51.
-
+:::
 
