@@ -3,8 +3,7 @@ title: Ch 10 tidy Dimension Reduction UMAP
 author: 
   name: Bruce Hartman
   affiliation: University of St. Francis
-date: 2026-09-26 Revised `r Sys.time()
-`
+date: 2026-09-26 Revised `r format(Sys.time(), "%Y-%m-%d %H:%M:%S")`
 output: 
   html_notebook: 
     toc: true

@@ -3,7 +3,7 @@ title: Advertising tidy Example
 author:
   name: Bruce Hartman
   affiliation: University of St. Francis
-date: 2026-10-02 Revised `r lubridate::now() %>% format_ISO8601()`
+date: 2026-10-02 Revised `r format(Sys.time(), "%Y-%m-%d %H:%M:%S")`
 output: 
   html_notebook:
     toc: TRUE
@@ -34,9 +34,8 @@ library(mbadtools) # course packages including tidyverse and tidymodels
 ```{r message=FALSE}
 # load the Advertising.csv data -------------
 # using Import Dataset
-# I moved the file into my project folder so it would be easy to find. 
 library(readr)
-Advertising <- read_csv("Advertising.csv")
+Advertising <- read_csv("DataMining/Advertising.csv")
 Advertising = Advertising %>% rename(Market=`...1`)
 Advertising %>% skim
 ```
@@ -171,11 +170,15 @@ two_lin_lm_obj %>% gg_residual_plots(items=8)
 We get [here](#t2) the exact results we got before without `tidy` modeling methods.
 
 # References
-::: {#r1}
+::: {#reference-block}
+
+[]{#r1}
 1. ISLR (2013), Chapter 2 Statistical Learning, page 15.
 
-:::{#r2}
+[]{#r2}
 2. Biecek, P. and Burzykowski, T. (2020) Exploratory Model Analysis. (https://ema.drwhy.ai/)
 
-:::{#r3} 
+[]{#r3} 
 3. Hartman, B. (2026) Advertising Example Notebook. Canvas,  [Advertising-Example-Notebook.nb.html](Advertising-Example-Notebook.nb.html)
+
+:::

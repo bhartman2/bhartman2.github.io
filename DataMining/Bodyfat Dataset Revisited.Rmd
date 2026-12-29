@@ -3,7 +3,7 @@ title: Bodyfat Dataset Revisited
 author: 
   name: Bruce Hartman
   affiliation: University of St. Francis
-date: 2026-08-14 Revised `r lubridate::now() %>% format_ISO8601()`
+date: 2026-08-14 Revised `r format(Sys.time(), "%Y-%m-%d %H:%M:%S")`
 output: 
   html_notebook: 
     toc: true
@@ -82,7 +82,7 @@ From the colors in the correlation table you can see that the 'anthro' variables
 This method runs auxiliary regressions on the potential drivers by omitting each variable in turn. If the r-squared of an aux regression is greater than the full model, we should omit that variable. Column `s` has a * if the condition for omission is met. There's a function for it in `mbadtools`.
 
 ```{r}
-Kleinsrule(bodyfat, target="DEXfat")
+Kleinsrule(bodyfat, response = "DEXfat")
 ```
 
 As you can see three of the `anthro...` drivers have a Klein's Rule r-squared greater than the full regression, so none would be disqualified.  
@@ -98,8 +98,7 @@ fmod %>% gg_residual_plots(items=8) #YVP plot
 ```
 
 ```{r}
-Kleinsrule(bodyfat %>% select(DEXfat, hipcirc, anthro3a, kneebreadth),
-            "DEXfat")
+Kleinsrule(bodyfat %>% select(DEXfat, hipcirc, anthro3a, kneebreadth), response = "DEXfat")
 ```
 Less evidence of multicollinearity.
 
@@ -197,5 +196,7 @@ We also tried a surrogate explainable model with RuleFit using `pre` and found a
 How useful is this for medical personnel? Read the reference for their take.
 
 # References
-:::{#r1}
-Ada L. Garcia, Karen Wagner, Torsten Hothorn, Corinna Koebnick, Hans-Joachim F. Zunft and Ulrike Trippo (2005), Improved prediction of body fat by measuring skinfold thickness, circumferences, and bone breadths. Obesity Research, 13(3), 626–634
+:::{#reference-block}
+
+[]{#r1}Ada L. Garcia, Karen Wagner, Torsten Hothorn, Corinna Koebnick, Hans-Joachim F. Zunft and Ulrike Trippo (2005), Improved prediction of body fat by measuring skinfold thickness, circumferences, and bone breadths. Obesity Research, 13(3), 626–634
+:::
