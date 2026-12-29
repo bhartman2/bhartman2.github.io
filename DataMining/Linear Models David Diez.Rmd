@@ -2,7 +2,7 @@
 title: "Linear Models"
 author:
   name: David Diez, UCLA; Bruce Hartman, University of St. Francis
-date: 2026-08-03 Revised `r lubridate::format_ISO8601(lubridate::now())`
+date: 2026-08-03 Revised `r format(Sys.time(), "%Y-%m-%d %H:%M:%S")`
 output:
   html_notebook:
     toc: true
